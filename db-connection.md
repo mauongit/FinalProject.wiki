@@ -10,3 +10,7 @@ http://httpsgithubcomcloudfoundryjava-buildpack.cfapps.io/
             "port": "3306",
             "username": "be4a2ab540791f",
             "password": "70457e39"
+
+
+D:\finalProject\FinalProject>cf push -p AddressValidationProj.war https://github
+.com/cloudfoundry/java-buildpack
