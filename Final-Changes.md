@@ -3,7 +3,7 @@ index.jsp:
 
 <div class="header">
         <h2>Please type below to search and validate the address</h2>
-        <h4>(Auto populates the matching addresses from database and validates the same)</h4>
+        <h4  style="color:blue;">(Auto populates the matching addresses from database and validates the same)</h4>
 </div>
 <span id="erroMessage" style="display:none;color:red">Please enter alphabet or number as the first character</span>
 <br />
@@ -111,7 +111,6 @@ $(document).ready(function() {
         });
     });
 });
-
 
 
 
