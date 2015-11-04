@@ -42,6 +42,7 @@ $(document).ready(function() {
                     //console.log("TErm::: " + term);
                     if(!validFormat.test(term)){
                     	$("#erroMessage").css("display","block");
+                    	 $("#erroMessageNoAddress").css("display","none");
                     	return;
                     	}
                     $("#erroMessage").css("display","none");
@@ -92,10 +93,15 @@ $(document).ready(function() {
 
                              	});
                               response(resultsArray.slice(0,10));
+                             
+                              foundInCache = true;
                               if(resultsArray.length<= 0){
                             	  foundInCache = false;
+                            	  $("#erroMessageNoAddress").css("display","block");
+                              }else{
+                            	  $("#erroMessageNoAddress").css("display","none");
                               }
-                              foundInCache = true;
+                              
                               /*var end = new Date().getTime();
                               var time = end - start;
                               console.log('Initial Cache Execution time: ' + time);*/
@@ -111,7 +117,3 @@ $(document).ready(function() {
         });
     });
 });
-
-
-
-
