@@ -1,11 +1,10 @@
 index.jsp:
 ===================
-
 <div class="header">
         <h2>Please type below to search and validate the address</h2>
-        <h4  style="color:blue;">(Auto populates the matching addresses from database and validates the same)</h4>
+        <h4 style="color:blue;">(Auto populates the matching addresses from database and validates the same)</h4>
 </div>
-<span id="erroMessage" style="display:none;color:red">Please enter alphabet or number as the first character</span>
+<span id="erroMessage" style="display:none;color:red"><h3>Please enter alphabet or number as the first character</h3></span>
 <br />
 <br />
 
@@ -19,7 +18,6 @@ index.jsp:
 <span id="erroMessageNoAddress" style="display:none;color:red"><h3>No Address found in our system, please search for a valid address.</h3></span>
 </body>
 </html>
-
 
 ========================= erromessage and h4
 
