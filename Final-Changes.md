@@ -1,10 +1,11 @@
 index.jsp:
 ===================
+<h1 style="position: absolute;top: 50px;left: 36%;font-weight: bold;font-family: sans-serif;">team</h1>
 <div class="header">
-        <h2>Please type below to search and validate the address</h2>
-        <h4 style="color:blue;">(Auto populates the matching addresses from database and validates the same)</h4>
+        <h2 style="font-family: sans-serif; text-align: center;">Please type below to search and validate the address</h2>
+        <h3 style="color:green;font-family: sans-serif; text-align: center;">(Auto populates the matching addresses from database and validates the same)</h3>
 </div>
-<span id="erroMessage" style="display:none;color:red"><h3>Please enter alphabet or number as the first character</h3></span>
+<span id="erroMessage" style="display:none;color:red;font-family: sans-serif; text-align: center;"><h3>Please enter alphabet or number as the first character</h3></span>
 <br />
 <br />
 
@@ -15,15 +16,13 @@ index.jsp:
   		
 </div>
 <br />
-<span id="erroMessageNoAddress" style="display:none;color:red"><h3>No Address found in our system, please search for a valid address.</h3></span>
+<span id="erroMessageNoAddress" style="display:none;color:red;font-family: sans-serif; text-align: center;"><h3>No Address found in our system, please search for a valid address.</h3></span>
 </body>
-</html>
 
 ========================= erromessage and h4
 
 auto js
 ===================
-
 var cache = {};
 
 
